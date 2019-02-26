@@ -4,4 +4,4 @@
 `cd git/research-outputs-ontology/src/ontology/imports`
 4. Robot commands (update for each respective file)
 
-robot extract --method STAR --term-file ero_terms.txt --input ero.owl --copy-ontology-annotations true --output ero_import.owl 
+`robot extract --method STAR --term-file ero_terms.txt --input ero.owl --copy-ontology-annotations true --output ero_import.owl`
