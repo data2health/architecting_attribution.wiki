@@ -1,4 +1,4 @@
-1. Download the source ontology that you want to import (OWL file). Most of the ontologies can be downloaded from BioPortal. Temporarily add the extraction source ontologies to the `research-outputs-ontology/src/ontology/imports` folder. (Note - All of the extraction source ontologies have been saved to our [google drive](https://drive.google.com/drive/folders/1VBu4d60NcD1QvhPcbVHnj0I8N--9pDmI) folder.
+1. Download the source ontology that you want to import (OWL file). Most of the ontologies can be downloaded from BioPortal. Temporarily* add the extraction source ontologies to the `research-outputs-ontology/src/ontology/imports` folder. (Note - All of the extraction source ontologies have been saved to our [google drive](https://drive.google.com/drive/folders/1VBu4d60NcD1QvhPcbVHnj0I8N--9pDmI) folder.
 2. Create a text file with a list of the purls (use underscores, not colon), save file as ontology_terms.txt in the `research-outputs-ontology/src/ontology/imports folder`.
 3. Navigate to imports file in the terminal:
 `cd git/research-outputs-ontology/src/ontology/imports`
@@ -18,7 +18,7 @@
 
 9. Edit roo-edit.owl in text editor: add all of the purls from the import files to the roo-edit.owl file
 
-Note:
+*/ **Note:**
 To remove files temporarily saved in your github repo, do the following commands:
 git clean -n _this will show you which files will be removed_
 git clean -f _this will remove unstaged files from your repo
