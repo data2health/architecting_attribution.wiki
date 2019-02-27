@@ -10,7 +10,7 @@
 `git commit -a -m "add message, such as create ero_import.owl file"`
 `git push`
 
-6.Open the import.owl file in a text editor (such as ero_import.owl)
+6. Open the import.owl file in a text editor (such as ero_import.owl)
 7. In the about line, make sure it has the correct IRI, for example:
 <owl:ontology rdf:about="http://purl.obolibrary.org/obo/roo/imports/ero_import.owl"
 
