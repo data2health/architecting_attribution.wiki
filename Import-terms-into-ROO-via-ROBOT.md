@@ -13,7 +13,7 @@
 
 6. Open the import.owl file in a text editor (such as ero_import.owl)
 7. In the about line, make sure it has the correct IRI, for example:
-<owl:Ontology rdf:about="http://purl.obolibrary.org/obo/roo/imports/ero_import.owl"
+<owl:Ontology rdf:about="http://purl.obolibrary.org/obo/roo/imports/ero_import.owl"/>
 
 8. Commit these changes to GitHub.
 
