@@ -19,7 +19,9 @@
 
 9. Edit roo-edit.owl in text editor: add all of the purls from the import files to the roo-edit.owl file
 
+10. Commit to GitHub
+
 */ **Note:**
-To remove files temporarily saved in your github repo, do the following commands:  
+To remove files temporarily saved in your GitHub repo, do the following commands:  
 git clean -n _(this will show you which files will be removed)_  
 git clean -f _(this will remove unstaged files from your repo)_
