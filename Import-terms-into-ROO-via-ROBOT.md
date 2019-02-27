@@ -14,4 +14,6 @@
 7. In the about line, make sure it has the correct IRI, for example:
 <owl:ontology rdf:about="http://purl.obolibrary.org/obo/roo/imports/ero_import.owl"
 
-8. Edit roo-edit.owl in text editor: add all of the purls from the import files to the roo-edit.owl file
+8. Commit these changes to GitHub.
+
+9. Edit roo-edit.owl in text editor: add all of the purls from the import files to the roo-edit.owl file
