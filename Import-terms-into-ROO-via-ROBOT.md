@@ -19,7 +19,10 @@
 
 9. Edit roo-edit.owl in text editor: add all of the purls from the import files to the roo-edit.owl file
 
-10. Commit to GitHub
+10. Edit catalog-v001.xml in text editor: add the uri for the import file you added (follow examples in the file, for example:
+<uri id="User Entered Import Resolution" name="http://purl.obolibrary.org/obo/roo/imports/ero_import.owl" uri="imports/ero_import.owl"/>
+
+11. Commit to GitHub
 
 */ **Note:**
 To remove files temporarily saved in your GitHub repo, do the following commands:  
