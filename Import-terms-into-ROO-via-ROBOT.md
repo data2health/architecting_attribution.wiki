@@ -7,8 +7,8 @@
 
 `robot extract --method STAR --term-file ero_terms.txt --input ero.owl --copy-ontology-annotations true --output ero_import.owl`
 
-5. This command will create the file `ero_import.owl` in the imports folder. Once this file is created, it needs to be committed to GitHub:
-`git commit -a -m "add message, such as create ero_import.owl file"`
+5. This command will create the file `ero_import.owl` in the imports folder. Once this file is created, it needs to be committed to GitHub:  
+`git commit -a -m "add message, such as create ero_import.owl file"`  
 `git push`
 
 6. Open the import.owl file in a text editor (such as ero_import.owl)
